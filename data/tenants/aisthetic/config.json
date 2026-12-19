@@ -7,16 +7,16 @@
   "accentColor": "#e8a1b5",
   "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
   "heroText": {
-    "el": "Διακόσμηση χώρου με floral λεπτομέρειες, συντριβάνια και seasonal προτάσεις.",
-    "en": "Living decor with floral details, fountains and seasonal picks."
+    "el": "Διακοσμητικά συντριβάνια, λουλούδια και επιλεγμένες λεπτομέρειες για το σπίτι.",
+    "en": "Decorative fountains, florals and considered details for the home."
   },
   "heroTitle": {
-    "el": "Home aesthetics για καθημερινή ηρεμία",
-    "en": "Home aesthetics for everyday calm"
+    "el": "Αισθητική που δίνει ζωή στον χώρο",
+    "en": "A little beauty for every space"
   },
   "heroSubtitle": {
-    "el": "Διάλεξε διακοσμητικά, λουλούδια και δώρα για όμορφες γωνιές στο σπίτι.",
-    "en": "Discover decor, floral pieces and gift ideas for beautiful home corners."
+    "el": "Ανακάλυψε συλλογές διακόσμησης και ιδέες για δώρα, για κάθε εποχή.",
+    "en": "Explore home decor collections and gift ideas for every season."
   },
   "web3Domain": "",
   "logoPath": "",
@@ -72,12 +72,12 @@
     "featuredIds": [],
     "secondaryCard": {
       "title": {
-        "el": "Seasonal living ideas",
-        "en": "Seasonal living ideas"
+        "el": "Εποχιακή διακόσμηση & δώρα",
+        "en": "Seasonal decor & gifts"
       },
       "text": {
-        "el": "Δες προτάσεις για άνοιξη, γιορτές και cozy home στιγμές.",
-        "en": "Browse spring, festive and cozy living inspirations."
+        "el": "Εξερεύνησε λουλούδια, διακοσμητικά και δώρα για την εποχή.",
+        "en": "Explore florals, decor and gifts for the season."
       },
       "link": "",
       "image": ""
